@@ -1,0 +1,15 @@
+# Node modules
+react-app/node_modules
+med-backend/node_modules
+
+# Build output
+react-app/dist
+med-backend/build
+
+# Environment variables
+react-app/.env
+med-backend/.env
+
+# System files
+.DS_Store
+Thumbs.db
